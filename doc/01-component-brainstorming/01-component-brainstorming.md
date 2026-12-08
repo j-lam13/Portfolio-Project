@@ -135,7 +135,6 @@ about different ways you might allow a client to manipulate your component.
 
 ### Example Component
 
-<!-- TODO: review this example component then delete this comment -->
 
 To help you brainstorm a few components, we've provided an example below of a
 component you already know well: NaturalNumber. We highly recommend that you
@@ -203,13 +202,22 @@ will likely refine your design to make your implementation easier to use.
 
 > Please use this section to share your designs.
 
-- Component Design #1: <!-- TODO: give component a name then delete this comment -->
+- Component Design #1: SubstitutionCipher
   - **Description**:
-    - <!-- TODO: describe your component then delete this comment -->
+    - The purpose of this component is to encrypt and decrypt strings. Those that are
+    encrypted will be mixed by a random substitution (could be based on a caesar cipher or
+    with a word)
   - **Kernel Methods**:
-    - <!-- TODO: list kernel methods then delete this comment -->
+    - `void substitute(char plaintext, char ciphertext)`
+    - `substitutioncipher.pair<P, C> remove(char plaintext)` - remove and return a
+    pair of plaintext and  its corresponding ciphertext
+    - `boolean mapped(char plaintext)` - checks if `plaintext` is mapped a `ciphertext` value
+    - `char value(char plaintext)` - returns the value that plaintext is mapped to
+    - `int size()` - reports the size of this
   - **Secondary Methods**:
-    - <!-- TODO: list secondary methods then delete this comment -->
+    - `void encrypt(String text, String key)` - scrambles `text` based on a `key`
+    - `void decrypt(String text, String key)` - unscrables `text` based on a `key`
+    - `String createKey(String word)` - creates a cipher key from given word
   - **Additional Considerations** (*note*: "I don't know" is an acceptable
     answer for each of the following questions):
     - Would this component be mutable? Answer and explain:
