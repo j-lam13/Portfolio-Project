@@ -6,7 +6,7 @@ package components.substitutioncipher;
 public interface SubstitutionCipher extends SubstitutionCipherKernel {
 
     /**
-     * TODO: Add description.
+     * Takes a given message and encrypts it based on a key.
      *
      * @param text
      *            text to be encrypted
@@ -17,7 +17,7 @@ public interface SubstitutionCipher extends SubstitutionCipherKernel {
     String encrypt(String text, String key);
 
     /**
-     * TODO: Add description.
+     * Takes an encrypted message and decrypts it based on a key.
      *
      * @param text
      *            text to be decrypted
@@ -28,7 +28,7 @@ public interface SubstitutionCipher extends SubstitutionCipherKernel {
     String decrypt(String text, String key);
 
     /**
-     * TODO: Add description.
+     * Creates a key based on a given word.
      *
      * @param word
      *            word that the cipher will be based on
