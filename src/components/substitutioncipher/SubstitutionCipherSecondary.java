@@ -40,6 +40,25 @@ public abstract class SubstitutionCipherSecondary
      */
     @Override
     public String createKey(String word) {
-        return null;
+        String key = "";
+        final int alphabetLength = 26;
+        final String alphabet = "abcdefghijklmnopqrstuvwxyz";
+        int count = 0;
+        while (count < word.length()) {
+            if (key.indexOf(word.charAt(count)) < 0) {
+                key += word.charAt(count);
+            }
+            count++;
+        }
+
+        count = 0;
+        while (key.length() < alphabetLength) {
+            if (key.indexOf(alphabet.charAt(count)) < 0) {
+                key += alphabet.charAt(count);
+            }
+            count++;
+        }
+
+        return key;
     }
 }
